@@ -1,0 +1,979 @@
+*{
+     padding: 0px;
+     margin: 0px;
+     box-sizing: border-box;
+}
+/*TYPOGRAPHY*/
+ h1, h2, h3, h4, h5, h6{
+     font-family: 'Poppins', sans-serif;
+}
+ a{
+     font-family: 'Poppins', sans-serif;
+}
+ p{
+     font-family: 'Inter', sans-serif;
+}
+/*NAVBAR*/
+ ul li a{
+     font-style: normal;
+     font-weight: 600;
+     font-size: 16px;
+     line-height: 22px;
+     text-decoration: none;
+}
+ li{
+     position: relative;
+}
+ .navbar-light .navbar-nav .nav-link {
+     color: #000000;
+}
+ .line-1:before {
+     content: '';
+     width: 65%;
+     height: 1px;
+     position: absolute;
+     border: 1px solid #bb3228;
+     top: 30px;
+     left: 20px;
+}
+ .line:after{
+     content: '';
+     width: 0;
+     height: 80%;
+     position: absolute;
+     border: 1px solid #efe9e9;
+     top: 3px;
+     left: 1px;
+}
+/*HERO SECTION*/
+/* .hero-section{
+     margin-top: 80px;
+}
+ .hero-content{
+     position: relative;
+}
+ .hero-section-right img{
+     width: 100%;
+}
+.hero-content li a{
+     font-style: normal;
+     font-weight: 600;
+     font-size: 16px;
+     line-height: 22px;
+     color: rgba(214, 212, 212, 0.88);
+}
+ .hero-content li a:hover{
+     color: rgba(214, 212, 212, 0.88);
+}
+ .hero-content span {
+     color: #B00000;
+}
+
+ .hero-section-left h1{
+     font-style: normal;
+     font-weight: bold;
+     font-size: 64px;
+     line-height: 77px;
+     color: #2E2E2E;
+     margin-top: 20px;
+}
+ .hero-section-left p{
+     font-style: normal;
+     font-weight: normal;
+     font-size: 16px;
+     line-height: 28px;
+     letter-spacing: 0.05em;
+     color: #808080;
+     margin-top: 40px;
+}
+ .nav-tabs {
+     position: relative;
+}
+ .nav-tabs:after {
+     content: '';
+     width: 25%;
+     height: 2%;
+     position: absolute;
+     border: 1px solid #efe9e9;
+     top: 38px;
+     z-index: -1;
+}
+ .button {
+     margin-top: 60px;
+}
+ .button1{
+     padding: 20px;
+     background: #B00000;
+     border-radius: 8px;
+     font-weight: normal;
+     font-size: 14px;
+     line-height: 24px;
+     color: #FFFFFF;
+     text-decoration: none;
+}
+ .button1:hover {
+     color: #FFFFFF;
+     box-shadow: 0px 0px 64px rgba(176, 0, 0, 0.3);
+}
+ .button2{
+     padding: 20px;
+     border-radius: 8px;
+     font-family: Poppins;
+     font-style: normal;
+     font-weight: normal;
+     font-size: 14px;
+     line-height: 24px;
+     color: #000000;
+     text-decoration: none;
+     border: 1px solid #000000;
+     box-sizing: border-box;
+     border-radius: 8px;
+     margin-left: 20px;
+}
+ .button2:hover{
+     color:black;
+}
+ .hero-section-left{
+    /*position: relative;
+    */
+}
+ .hero-content ul:after{
+     content: '';
+     width: 18%;
+     height: 3px;
+     position: absolute;
+     border: 1px solid #efe9e9;
+     background: #efe9e9;
+     top: 25px;
+     left: 5px;
+}
+ .line1:before {
+     content: '';
+     width: 65%;
+     height: 3px;
+     position: absolute;
+     background: #B00000;
+     top: 25px;
+     z-index: 1;
+     left: 5px;
+}
+ .nav-tabs .nav-link.active{
+     color: #920000;
+     border-bottom: #920000 3px solid;
+     opacity: 1;
+     transform: scale(1);
+}
+ .nav-tabs .nav-link{
+     color: #525252;
+     margin-right: 5px;
+     transition:opacity 500ms ease-in-out 0ms,tranform 500ms,ease-in-out 0ms;
+     border: none;
+     font-style: normal;
+     font-weight: 600;
+     font-size: 16px;
+     line-height: 22px;
+}
+ .nav-tabs {
+     border-bottom: none;
+}*/
+/*LOGO SECTION*/
+ .logo-box-left h1{
+     font-family: 'Inter', sans-serif;
+     font-style: normal;
+     font-weight: 800;
+     font-size: 54px;
+     line-height: 64px;
+     color: #18191F;
+}
+ .logo-box-left p{
+     font-style: normal;
+     font-weight: normal;
+     font-size: 18px;
+     line-height: 32px;
+     color: #18191F;
+     margin-top: 20px;
+}
+ .card-box{
+     margin-top: 50px;
+}
+ .card-box-1 h1 {
+     font-style: normal;
+     font-weight: bold;
+     font-size: 20px;
+     line-height: 30px;
+     color: #000000;
+     margin-top: 10px;
+}
+ .card-box-1 p {
+     margin-top: 10px;
+     font-style: normal;
+     font-weight: 300;
+     font-size: 14px;
+     line-height: 22px;
+     text-align: center;
+     color: #000000;
+}
+ .Rectangle3{
+     margin-top: 30px;
+}
+/*TEXT BOX*/
+ .text-box {
+     margin-top: 50px;
+}
+ .text-box h1{
+     font-style: normal;
+     font-weight: 600;
+     font-size: 50px;
+     line-height: 60px;
+     text-align: center;
+     color: #000000;
+}
+ .button-box {
+     margin-top: 50px;
+}
+ .button-box h6{
+     font-style: normal;
+     font-weight: normal;
+     font-size: 24px;
+     line-height: 25px;
+     text-align: center;
+     color: #000000;
+}
+ .button-box span{
+     background: #FFE87A;
+     font-style: normal;
+     font-weight: 500;
+     font-size: 12px;
+     line-height: 9px;
+     text-align: center;
+     color: #000000;
+     border-radius: 8px;
+}
+ .switch {
+     position: relative;
+     display: inline-block;
+     width: 80px;
+     height: 45px;
+     margin-left: 40px;
+     margin-right: 40px;
+}
+ .switch input {
+     opacity: 0;
+     width: 0;
+     height: 0;
+}
+ .slider {
+     position: absolute;
+     cursor: pointer;
+     top: -12px;
+     left: -2px;
+     right: 4px;
+     bottom: 12px;
+}
+ .slider:before {
+     position: absolute;
+     content: "";
+     height: 26px;
+     width: 26px;
+     left: 5px;
+     bottom: 10px;
+     background-color: white;
+     -webkit-transition: .4s;
+     transition: .4s;
+}
+ input:checked + .slider {
+     background-color: #C4C4C4;
+}
+ input:focus + .slider {
+     box-shadow: 0 0 1px #2196F3;
+}
+ input:checked + .slider:before {
+     -webkit-transform: translateX(40px);
+     -ms-transform: translateX(40px);
+     transform: translateX(42px);
+}
+ .slider.round:before {
+     border-radius: 50%;
+}
+ .switch span{
+     background: #B00000;
+     border-radius: 73px;
+}
+ .select {
+     margin-top: 40px;
+     position: relative;
+     width: 80%;
+     margin: 0 auto;
+}
+ .select ul li a {
+     font-style: normal;
+     font-weight: 600;
+     font-size: 30px;
+     line-height: 40px;
+     text-align: center;
+     color: #000000;
+     text-decoration: none;
+     marker: none;
+}
+ .select:after {
+     content: '';
+     width: 100%;
+     height: 3px;
+     position: absolute;
+     border: 1px solid #efe9e9;
+     background: #efe9e9;
+     top: 58px;
+     z-index: -1;
+}
+ .line3:before {
+     content: '';
+     width: 50%;
+     height: 3px;
+     position: absolute;
+     background: #B00000;
+     z-index: 1;
+     top: 50px;
+}
+ .line4:before {
+     content: '';
+     width: 50%;
+     height: 3px;
+     position: absolute;
+     background: #B00000;
+     z-index: 1;
+     top: 50px;
+     right: 0;
+}
+/*CARD BOX2*/
+ .card-box2{
+     margin-top: 50px;
+}
+ .card-body{
+     margin: 0 auto;
+     background: #FFFFFF;
+     border: 1.5px solid #C4C4C4;
+     box-sizing: border-box;
+     box-shadow: inset 0px 0px 4px rgba(0, 0, 0, 0.25);
+     border-radius: 15px;
+     width: 360px;
+}
+ .button3{
+     background: #FFFFFF;
+     border: 2px solid #000000;
+     box-sizing: border-box;
+     border-radius: 12px;
+     color: #000000;
+     text-decoration: none;
+     font-weight: 600;
+     font-size: 24px;
+     line-height: 32px;
+}
+ .button3:hover{
+     color:black;
+}
+.nav-standrads .nav-link.active{
+     border: none;
+     border-bottom: #920000 3px solid;
+     opacity: 1;
+     transform: scale(1);
+     width: 100%;
+}
+ .nav-standrads .nav-link{
+     color: #525252;
+     border: none;
+     margin-right: 5px;
+     transition:opacity 500ms ease-in-out 0ms,tranform 500ms,ease-in-out 0ms;
+}
+ .standrads{
+     position: relative;
+}
+ .nav-standrads .nav-item{
+     width: 50%;
+     text-align: center;
+}
+ .card-body ul{
+     list-style: none;
+     text-decoration: none;
+     margin-top: 20px;
+     padding-left: 0px;
+}
+ .card-body li a{
+     text-decoration: none;
+     margin-left: 10px;
+     font-style: normal;
+     font-weight: bold;
+     font-size: 16px;
+     line-height: 24px;
+     font-feature-settings: 'pnum' on, 'lnum' on;
+     color: #808080;
+}
+ .card-body li {
+     padding-top: 15px;
+}
+ .card-body ul li:before {
+     content: '✓';
+}
+ .card-body h1{
+     font-style: normal;
+     font-weight: 600;
+     font-size: 28px;
+     line-height: 25px;
+     color: #000000;
+}
+ .card-body h2{
+     font-style: normal;
+     font-weight: 600;
+     font-size: 28px;
+     line-height: 25px;
+     color: #000000;
+}
+ .card-body h5{
+     font-style: normal;
+     font-weight: 300;
+     font-size: 14px;
+     line-height: 14px;
+     color: #000000;
+     margin-bottom: 30px;
+}
+ .card-body p{
+     font-style: normal;
+     font-weight: normal;
+     font-size: 12px;
+     line-height: 18px;
+     color: #000000;
+     margin-top: 20px;
+}
+ .card-box-3{
+     width: 80%;
+     margin: 50px auto;
+     position: relative;
+}
+ .card-box-3 h1{
+     font-style: normal;
+     font-weight: 800;
+     font-size: 46px;
+     line-height: 64px;
+     font-feature-settings: 'salt' on, 'liga' off;
+     color: #18191F;
+     margin-top: -70px;
+     margin-left: 90px;
+}
+ .colen{
+     opacity: 0.3;
+}
+ .card-box-3 p{
+     margin-left: 90px;
+}
+ .card-box-text{
+     width: 60%;
+     float: right;
+     box-shadow: 0px 10px 20px rgba(41, 41, 42, 0.07);
+     border-radius: 8px;
+}
+ .card-box-text h1{
+     margin-top: 0px;
+     font-style: normal;
+     font-weight: bold;
+     font-size: 18px;
+     line-height: 28px;
+}
+ .card-box-text p{
+     margin-left: 0px;
+     font-style: normal;
+     font-weight: normal;
+     font-size: 16px;
+     line-height: 32px;
+}
+ .card-box-text-2 h1{
+     margin-top: 0px;
+     font-style: normal;
+     font-weight: bold;
+     font-size: 18px;
+     line-height: 28px;
+}
+ .text-p{
+     font-style: normal;
+     font-weight: 500;
+     font-size: 14px;
+     line-height: 24px;
+     color: #969BAB;
+}
+ .card-box-text-2{
+     box-shadow: 0px 10px 20px rgba(41, 41, 42, 0.07);
+     border-radius: 8px;
+}
+ .card-box-text-2 p{
+     margin-left: 0px;
+     font-style: normal;
+     font-weight: normal;
+     font-size: 16px;
+     line-height: 32px;
+}
+ .card-box-text-2 h1{
+     margin-top: 0px;
+     font-style: normal;
+     font-weight: bold;
+     font-size: 18px;
+     line-height: 28px;
+}
+ .jpnl{
+     margin-top: 30px;
+}
+ .LeeveOn{
+     margin-top: 65px;
+}
+ .text-box5{
+     margin-top: 60px;
+}
+ .text-box5-iner{
+     position: relative;
+}
+ .text-box5-iner {
+     background-image: url(../images/Group7.png);
+     background-repeat: no-repeat;
+     background-size: contain;
+     background-position: center;
+}
+ .text-box5-iner h1 {
+     padding-top: 90px;
+     padding-bottom: 190px;
+     font-style: normal;
+     font-weight: 600;
+     font-size: 64px;
+     line-height: 88px;
+     text-align: center;
+     color: #2E2E2E;
+}
+ .watsap-button{
+     font-weight: normal;
+     font-size: 16px;
+     line-height: 24px;
+     color: #FFFFFF;
+     top: 350px;
+     border-radius: 8px;
+     list-style: none;
+     text-decoration: none;
+     position: absolute;
+     left: 0px;
+     right: 0px;
+}
+ .watsap-button a{
+     font-weight: normal;
+     font-size: 16px;
+     line-height: 24px;
+     background: #B00000;
+     border-radius: 8px;
+     list-style: none;
+     text-decoration: none;
+     color: white;
+}
+/*FOOTER*/
+
+ .footer{
+     background-color: #B00000;
+     margin-top: 60px;
+}
+ .footer p{
+     font-size: 18px;
+     line-height: 32px;
+     color: #E6E6E6;
+}
+ .footer ul li{
+     text-decoration: none;
+     list-style: none;
+     margin-top: 25px;
+}
+ footer ul li h6 a{
+     font-weight: bold;
+}
+ .footer ul li a{
+     font-weight: normal;
+     font-size: 16px;
+     line-height: 32px;
+     color: #E6E6E6;
+     list-style: none;
+     text-decoration: none;
+}
+ .copyright p{
+     font-size: 18px;
+     line-height: 32px;
+}
+ @media (max-width: 1400px){
+     .hero-section-left h1 {
+         font-size: 60px;
+         line-height: 64px;
+    }
+     .logo-box-left h1 {
+         font-size: 44px;
+    }
+     .logo-box-left p {
+         font-size: 14px;
+    }
+     .card-body {
+         width: 300px;
+    }
+     .button3 {
+         font-size: 16px;
+    }
+     .card-body li a {
+         font-size: 14px;
+    }
+     .hero-content ul:after {
+         width: 21%;
+    }
+     .nav-tabs:after {
+         width: 28%;
+    }
+}
+ @media (max-width: 1200px){
+     .hero-section-left h1 {
+         font-size: 54px;
+         line-height: 60px;
+    }
+     .hero-section-left p {
+         margin-top: 10px;
+         line-height: 22px;
+    }
+     .button {
+         margin-top: 50px;
+    }
+     .logo-box-left h1 {
+         font-size: 36px;
+         line-height: 48px;
+    }
+     .logo-box-left p {
+         font-size: 16px;
+         margin-top: 0px;
+         line-height: 30px;
+    }
+     .card-body {
+         width: 270px;
+    }
+     .card-body p {
+         font-size: 14px;
+    }
+     .button3 {
+         font-size: 12px;
+    }
+     .card-body li a {
+         font-size: 14px;
+    }
+     .card-box-3 h1 {
+         font-size: 38px;
+         line-height: 60px;
+    }
+     .card-box-text p {
+         font-size: 14px;
+         line-height: 24px;
+    }
+     .card-box-1 h1 {
+         font-size: 16px;
+    }
+     .card-box-text h1{
+         margin-top: 0px;
+         font-size: 20px;
+         line-height: 15px;
+    }
+     .card-box-text-2 h1{
+         margin-top: 0px;
+         font-size: 20px;
+         line-height: 15px;
+    }
+     .card-box-text-2 p{
+         font-size: 14px;
+         line-height: 24px;
+    }
+     .text-box5-iner h1 {
+         font-size: 52px;
+         line-height: 56px;
+    }
+     .watsap-button {
+         top: 235px;
+    }
+     .footer ul li a {
+         font-size: 16px;
+         line-height: 0px;
+    }
+     .footer ul li {
+         margin-top: 15px;
+    }
+     .footer p {
+         font-size: 16px;
+         line-height: 20px;
+    }
+     .nav-tabs:after {
+         width: 35%;
+    }
+}
+ @media (max-width:992px){
+     .hero-section {
+         margin-top: 0px;
+    }
+     .hero-section-left h1 {
+         line-height: 74px;
+    }
+     .hero-section-left p {
+         margin-top: 25px;
+         line-height: 30px;
+         font-size: 20px;
+    }
+     .card-body {
+         width: 310px;
+    }
+     .card-box-1{
+         box-shadow: inset 0px 0px 4px rgba(0, 0, 0, 0.25);
+         border-radius: 15px;
+         padding-top: 20px;
+         padding-bottom: 20px;
+         margin-top: 10px;
+    }
+     .card-box-3 h1 {
+         font-size: 28px;
+         line-height: 48px;
+         margin-top: -48px;
+    }
+     .card-box-3 {
+         width: 100%;
+    }
+     .card-box-text {
+         width: 70%;
+    }
+     .card-box-text h1 {
+         font-size: 24px;
+         line-height: 19px;
+         margin-top: 0px;
+    }
+     .card-box-text-2 h1 {
+         font-size: 24px;
+         line-height: 19px;
+         margin-top: 0px 
+    }
+     .logo-box-left h1 {
+         line-height: 50px;
+         font-size: 50px;
+    }
+     .logo-box-left p {
+         font-size: 20px;
+         line-height: 30px;
+         margin-top: 20px;
+    }
+     .footer ul{
+         padding-left: 0px;
+    }
+     .text-box5-iner h1 {
+         font-size: 42px;
+    }
+     .text-box5-iner h1 {
+         padding-top: 40px;
+         padding-bottom: 110px;
+         font-size: 30px;
+         line-height: 35px;
+    }
+     .watsap-button {
+         top: 140px;
+    }
+     .line-1:before {
+         width: 12%;
+         top: 30px;
+         left: 10px;
+    }
+     .hero-content ul:after {
+         width: 34%;
+    }
+     .nav-tabs:after {
+         width: 46%;
+    }
+}
+ @media (max-width: 768px){
+      .hero-section {
+        text-align: center;
+    }
+    li {
+   
+    margin: 0 auto;
+}
+     .hero-section-left h1 {
+         line-height: 65px;
+         font-size: 52px;
+        
+    }
+     .hero-section-left p {
+         font-size: 18px;
+    }
+     .logo-box-left h1 {
+         line-height: 50px;
+         font-size: 36px;
+    }
+     .logo-box-left p {
+         font-size: 16px;
+    }
+     .text-box h1 {
+         font-size: 40px;
+    }
+     .card-body {
+         width: 230px;
+    }
+     .button3 {
+         font-size: 18px;
+    }
+     .card-box-text {
+         width: 100%;
+    }
+     .card-box-3 h1 {
+         font-size: 24px;
+         line-height: 32px;
+         margin-left: 2px;
+    }
+     .card-box-3 p {
+         margin-left: 0px;
+    }
+     .card-box-text h1 {
+         font-size: 24px;
+         line-height: 19px;
+         margin-top: 0px;
+    }
+     .card-body li a {
+         font-size: 14px;
+    }
+     .card-body p {
+         font-size: 14px;
+    }
+     .card-body h5 {
+         font-size: 12px;
+    }
+     .button-box h6 {
+         font-size: 22px;
+    }
+     .select:before {
+         width: 45%;
+    }
+     .footer p {
+         font-size: 14px;
+    }
+     .footer ul li a {
+         font-size: 14px;
+    }
+     .hero-content ul:after {
+         width: 46%;
+    }
+     .watsap-button a {
+         font-size: 10px;
+    }
+   .nav-tabs:after {
+    width: 85%;
+    left: 35px;
+    }
+     .select:after {
+         top: 54px;
+    }
+    .logo-box{
+        text-align: center;
+    }
+}
+ @media (max-width: 575px){
+       .hero-section {
+        text-align: center;
+    }
+     .hero-section-left h1 {
+         line-height: 40px;
+         font-size: 40px;
+    }
+     .hero-section-left p {
+         font-size: 16px;
+         line-height: 20px;
+    }
+    .button {
+    text-align: center;
+}
+     .button1 {
+         padding: 10px;
+         font-size: 10px;
+    }
+     .button1:hover {
+         color: #FFFFFF;
+         box-shadow: 0px 0px 64px rgba(176, 0, 0, 0.3);
+    }
+     .button2 {
+         padding: 10px;
+         font-size: 10px;
+         
+    }
+   
+     .logo-box-left p {
+         font-size: 16px;
+         line-height: 26px;
+    }
+     .card-body {
+         width: 80%;
+    }
+     .Rectangle3{
+         margin-top: 30px;
+    }
+     .Vector {
+         margin-top: 50px;
+    }
+     .text-box h1 {
+         font-size: 26px;
+         line-height: 40px;
+    }
+     .button-box h6 {
+         font-size: 18px;
+    }
+     .select h1 {
+         font-size: 22px;
+    }
+     .button3 {
+         font-size: 14px;
+    }
+     .card-body p {
+         font-size: 12px;
+    }
+     .card-body li a {
+         font-size: 12px;
+    }
+     .card-box-3 h1 {
+         font-size: 30px;
+    }
+     .logo-box-left h1 {
+         font-size:36px;
+    }
+     .text-box5-iner h1 {
+         font-size: 16px;
+         line-height: 15px;
+         padding-top: 45px;
+         padding-bottom: 60px;
+    }
+    .select {
+    width: 70%;
+}
+     .watsap-button {
+         top: 90px;
+    }
+     .card-box-1{
+         width: 80%;
+         margin: 10px auto;
+    }
+     .card-box-text {
+         width: 100%;
+    }
+     .watsap-button a {
+         font-size: 10px;
+    }
+     .nav-tabs:after {
+         width: 90%;
+         left: 25px;
+    }
+     .hero-section li{
+         margin: 0 auto;
+    }
+     .nav-tabs .nav-link {
+         margin-right: 0px;
+    }
+     .select:after {
+         top: 52px;
+    }
+       .logo-box{
+        text-align: center;
+    }
+}
+ 
